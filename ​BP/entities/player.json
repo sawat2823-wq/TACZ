@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "minecraft:player",
+      "is_spawnable": false,
+      "is_summonable": false,
+      "is_experimental": false,
+      "scripts": {
+        "animate": ["tacz_input"]
+      },
+      "animations": {
+        "tacz_input": "controller.animation.tacz_input"
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["player"]
+      }
+    }
+  }
+}
